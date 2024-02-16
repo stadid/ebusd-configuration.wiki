@@ -1,4 +1,4 @@
-### Goal of the PR
+### Goal
 
 **To be able to manage regulator "away" mode via ebusd and have the same functionality as interacting physically with the regulator.**
 
