@@ -1,6 +1,6 @@
 ### Goal
 
-**To be able to manage regulator "away" mode via ebusd and have the same functionality as interacting physically with the regulator.**
+**To be able to manage regulator "away" (absence) mode via ebusd and have the same functionality as interacting physically with the regulator.**
 
 
 ### Description of the physical interaction with the regulator
@@ -20,7 +20,7 @@ For "away" mode  the following parameters are available in the regulator during 
 For MyVaillant app behavior is the following:
 - While activating "away" mode through the app it results in applying this mode for all currently present in the system heating zones and HWC, if also present) - no individual zones setting possible. *Needs to be confirmed, it' our assumption.
 - User could not set mode start/end date/time.
-- Away mode activated only until the end of the current day
+- Away mode activated for exactly one year from the date of activation
 
 
 
